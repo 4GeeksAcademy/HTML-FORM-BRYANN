@@ -13,28 +13,27 @@
 
 <body>
     <div class="card text-center">
-        <div class="card-header">
+        <div class="card-header fw-bold text-start">
             Payment from example
         </div>
         <div class="card-body">
-            <div class="alert alert-danger" role="alert">
-                A simple danger alert—check it out!
+            <div class="alert alert-danger text-start role="alert">
+                Some fields are missing
             </div>
             <form class="row g-3 text-start">
                 <div class="col-5">
                     <label for="inputEmail4" class="form-label">Card#</label>
-                    <input type="email" class="form-control" id="inputEmail4" placeholder="XXXX-XXXX-XXXX-XXXX">
+                    <input type="number" class="form-control" id="inputEmail4" placeholder="XXXX-XXXX-XXXX-XXXX">
                 </div>
                 <div class="col-3">
                     <label for="inputPassword4" class="form-label">CVC#</label>
-                    <input type="password" class="form-control" id="inputPassword4" placeholder="0000">
+                    <input type="number" class="form-control" id="inputPassword4" placeholder="0000">
                 </div>
                 <div class="col-sm-3">
-                    <label for="specificSizeInputGroupUsername" class="form-label">Amount</label>
-                    <label class="visually-hidden" for="specificSizeInputGroupUsername">Amount</label>
+                    <label class="number" for="specificSizeInputGroupUsername">Amount</label>
                     <div class="input-group">
                         <div class="input-group-text">$</div>
-                        <input type="text" class="form-control" id="specificSizeInputGroupUsername"
+                        <input type="number" class="form-control" id="specificSizeInputGroupUsername"
                             placeholder="Amount">
                     </div>
                 </div>
@@ -54,7 +53,13 @@
                     <label for="inputState" class="form-label">State</label>
                     <select id="inputState" class="form-select">
                         <option selected>Pick a State</option>
-                        <option>...</option>
+                        <option>FL</option>
+                        <option>AL</option>
+                        <option>NY</option>
+                        <option>OK</option>
+                        <option>OH</option>
+                        <option>KT</option>
+                        <option>CA</option>
                     </select>
                 </div>
                 <div class="col-3">
@@ -64,13 +69,13 @@
 
                 <fieldset class="row g-3">
                     <div class="col-md-6">
-                        <label for="inputEmail4" class="form-label">We accept</label>
+                        <label for="inputEmail4" class="form-label">We accept:</label>
                         <div class="row">
-                            <div class="col-1 form-check bg-secondary p-4">
+                            <div class="col-1 form-check bg-secondary p-4 pl-2" style="margin-left: 10px;">
                                 <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1"
                                     value="option1" checked>
                                 <label class="form-check-label" for="gridRadios1">
-                                    <i class="fa-brands fa-cc-visa"></i>
+                                    <i class="fa-brands fa-cc-mastercard"></i>
                                 </label>
                             </div>
                             <div class="col-1 form-check bg-secondary p-4">
@@ -84,14 +89,14 @@
                                 <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1"
                                     value="option1" checked>
                                 <label class="form-check-label" for="gridRadios1">
-                                    <i class="fa-brands fa-cc-visa"></i>
+                                    <i class="fa-brands fa-cc-diners-club"></i>
                                 </label>
                             </div>
                             <div class="col-1 form-check bg-secondary p-4">
                                 <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1"
                                     value="option1" checked>
                                 <label class="form-check-label" for="gridRadios1">
-                                    <i class="fa-brands fa-cc-visa"></i>
+                                    <i class="fa-brands fa-cc-amex"></i>
                                 </label>
                             </div>
                         </div>
@@ -99,9 +104,10 @@
 
                     <div class="col-6 form-floating" style="margin-left: auto;">
                         <div class="mb-3">
-                            <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                            <label for="exampleFormControlTextarea1" class="form-label">Message</label>
                             <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
-                            <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                            <label for="exampleFormControlTextarea1" class="form-label fw-lighter">Add any notes
+                                here</label>
                         </div>
                     </div>
                 </fieldset>
